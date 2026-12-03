@@ -447,6 +447,7 @@ https://neovim.io/doc/user/gui.html#gui-config,,gui-start
 https://neovim.io/doc/user/gui.html#ginit.vim,,gui-init gvimrc $MYGVIMRC
 https://neovim.io/doc/user/gui.html#ui-lifecycle,
 https://neovim.io/doc/user/gui.html#%3Adetach,,E5768
+https://neovim.io/doc/user/gui.html#detachable,,:detach!
 https://neovim.io/doc/user/gui.html#%3Arestart,,:restart! E5201
 https://neovim.io/doc/user/gui.html#%3Aconnect,
 https://neovim.io/doc/user/gui.html#E6102,
@@ -3295,10 +3296,12 @@ https://neovim.io/doc/user/insert.html#O,
 https://neovim.io/doc/user/insert.html#inserting-ex,
 https://neovim.io/doc/user/insert.html#%3Aa,,:append
 https://neovim.io/doc/user/insert.html#%3Ai,,:in :insert
+https://neovim.io/doc/user/insert.html#ex-text-input,
 https://neovim.io/doc/user/insert.html#%3Astart,,:startinsert
 https://neovim.io/doc/user/insert.html#%3Astopi,,:stopinsert
-https://neovim.io/doc/user/insert.html#replacing-ex,,:startreplace
-https://neovim.io/doc/user/insert.html#%3Astartgreplace,
+https://neovim.io/doc/user/insert.html#replacing-ex,
+https://neovim.io/doc/user/insert.html#%3Astartr,,:startreplace
+https://neovim.io/doc/user/insert.html#%3Astartg,,:startgreplace
 https://neovim.io/doc/user/insert.html#inserting-file,
 https://neovim.io/doc/user/insert.html#%3Ar,,:re :read
 https://neovim.io/doc/user/insert.html#file-read,
@@ -4129,6 +4132,8 @@ https://neovim.io/doc/user/api.html#msgpack-rpc,
 https://neovim.io/doc/user/api.html#rpc-connecting,
 https://neovim.io/doc/user/api.html#api-definitions,
 https://neovim.io/doc/user/api.html#api-types,
+https://neovim.io/doc/user/api.html#api-string,
+https://neovim.io/doc/user/api.html#api-lines,
 https://neovim.io/doc/user/api.html#api-indexing,
 https://neovim.io/doc/user/api.html#api-fast,,deferred schedule
 https://neovim.io/doc/user/api.html#api-metadata,
